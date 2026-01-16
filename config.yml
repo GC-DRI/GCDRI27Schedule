@@ -73,5 +73,11 @@ sessions:
    description: "Analyzing textual data opens a new way to interrogate the world. Put simply, it is a way to 'read' and interpret the incredible amount of text generated past and present. This workshop will introduce techniques that can help you get a handle on textual data, turn qualitative texts into quantitative objects. We will be using the Natural Language Toolkit (NLTK) package in Python and thinking through how to clean data and start using our analytical muscles to conceptualize and operationalize this textual data."
  - date: 2026-01-23
    time: 9:00 
-   title: "Track B: Introduction to Mapping with QGIS"
-   description: "In this workshop, you will learn About the basics of making digital maps using the open access tool QGIS. You will learn about points, polygons, vectors, and how to create layers of detail."
+   title: "Track B: Foundations of Mapping"
+   workshop: mapping-foundations
+   description: "Mapping is a powerful way to analyze, visualize, and explore spatial data. A Geographic Information System (GIS) is a mapping technology that allows users to analyze spatial data and produce cartographic visualizations. This workshop will teach you the foundational concepts of GIS that are applicable across platforms."
+ - date: 2026-01-23
+   time: 10:30
+   title: "Track B: Fundamentals of QGIS"
+   workshop: mapping-fundamentals
+   description: "This workshop builds on the foundational concepts of cartography to teach you fundamentals of map creation in QGIS. You will analyze and visualize data from New York City's 311 hotline. Using a fundamental mapping workflow, you will find the answer to the question, 'In which NYC neighborhoods are the most noise complaints filed?'"
