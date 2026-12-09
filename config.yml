@@ -18,8 +18,8 @@ contact: [{ name: 'Matthew K. Gold', email: 'mgold@gc.cuny.edu'}]
 language: "en"
 
 # Start date
-datestart: 2026-01-20
-enddate: 2026-01-23
+datestart: 2027-01-22
+enddate: 2027-01-27
 
 instructors: ["Peyton Cordero", "Meha Gupta", "Ian G. Williams", "Sara Feinstein", "Zhilang Liu", "Sophie Bala", "Shokran Rahiminezhad"]
 
@@ -27,7 +27,7 @@ workshopsuser: 'GC-DRI'
 workshopsrepo: 'DRI27' 
 
 sessions:
- - date: 2027-01-222
+ - date: 2027-01-22
    time: 09:00 
    title: "Welcome to GC DRI: Introduction and Orientation"
    description: "During this introductory session, we will introduce all of the instructors and get to know one another. We will give an overview of the DHRIFT platform, which is the website we will use for each of the workshops, and we will cover how to use the features of the curriculum website. There will be time to talk about what workshops we will be covering during the coming week, explanations of what platforms we will be using for communication, and discussion about how to ask questions, troubleshoot, and learn more. By the end of this session, you should feel comfortable with the learning environment for GC DRI and know how to ask questions and get help when you need it."
