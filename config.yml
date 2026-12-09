@@ -39,6 +39,7 @@ sessions:
  - date: 2027-01-22
    time: 12:30
    title: "Wrap-Up"
+   description: "We'll close-out and reflect on the day's learning."
  - date: 2027-01-25
    time: 09:00 
    title: "Data Literacies and Ethics"
@@ -52,6 +53,7 @@ sessions:
  - date: 2027-01-25
    time: 12:30
    title: "Wrap-Up"
+   description: "We'll close-out and reflect on the day's learning."
  - date: 2027-01-26
    time: 9:00 
    title: "Introduction to Python"
@@ -60,11 +62,13 @@ sessions:
   - date: 2027-01-26
    time: 12:30
    title: "Wrap-Up"
+   description: "We'll close-out and reflect on the day's learning."
  - date: 2027-01-27
    time: 9:00 
    title: "Foundations of Mapping"
    workshop: mapping-foundations
    description: "Mapping is a powerful way to analyze, visualize, and explore spatial data. A Geographic Information System (GIS) is a mapping technology that allows users to analyze spatial data and produce cartographic visualizations. This workshop will teach you the foundational concepts of GIS that are applicable across platforms."
-    - date: 2027-01-22
+    - date: 2027-01-27
    time: 12:30
    title: "Wrap-Up"
+   description: "We'll close-out on what we've learned across the GC DRI."
