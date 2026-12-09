@@ -59,7 +59,7 @@ sessions:
    title: "Introduction to Python"
    workshop: python
    description: "Python is a general-purpose programming language suitable for a wide variety of tasks in the digital humanities. Learning Python fundamentals is a gateway to analyzing data, creating visualizations, composing interactive websites, scraping the internet, and engaging in the distant reading of texts. This workshop first introduces participants to core programming concepts such as data types, variables, and functions. Participants will then learn about basic control flow by writing small programs with loops and conditional statements. They will also learn to problem solve, and practice searching for answers and debugging scripts. The workshop wraps up by exposing participants to intermediate tools for further exploration."
-  - date: 2027-01-26
+ - date: 2027-01-26
    time: 12:30
    title: "Wrap-Up"
    description: "We'll close-out and reflect on the day's learning."
@@ -68,7 +68,7 @@ sessions:
    title: "Foundations of Mapping"
    workshop: mapping-foundations
    description: "Mapping is a powerful way to analyze, visualize, and explore spatial data. A Geographic Information System (GIS) is a mapping technology that allows users to analyze spatial data and produce cartographic visualizations. This workshop will teach you the foundational concepts of GIS that are applicable across platforms."
-    - date: 2027-01-27
+ - date: 2027-01-27
    time: 12:30
    title: "Wrap-Up"
    description: "We'll close-out on what we've learned across the GC DRI."
