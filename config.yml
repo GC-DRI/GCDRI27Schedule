@@ -39,7 +39,7 @@ sessions:
  - date: 2027-01-22
    time: 12:30
    title: "Wrap-Up"
-   description: "We'll close-out and reflect on the day's learning."
+   description: "We'll close-out and reflect on the day's learning before we break for the weekend."
  - date: 2027-01-25
    time: 09:00 
    title: "Data Literacies and Ethics"
@@ -68,6 +68,11 @@ sessions:
    title: "Foundations of Mapping"
    workshop: mapping-foundations
    description: "Mapping is a powerful way to analyze, visualize, and explore spatial data. A Geographic Information System (GIS) is a mapping technology that allows users to analyze spatial data and produce cartographic visualizations. This workshop will teach you the foundational concepts of GIS that are applicable across platforms."
+ - date: 2027-01-27
+   time: 11:00 
+   title: "Mapping Fundamentals: Introduction to QGIS"
+   workshop: mapping-fundamentals
+   description: "QGIS is an open-source GIS platform that allows users to analyze spatial data and produce cartographic visualizations. This workshop will teach you the foundational concepts of QGIS that are applicable across platforms."
  - date: 2027-01-27
    time: 12:30
    title: "Wrap-Up"
