@@ -70,9 +70,9 @@ sessions:
    description: "Mapping is a powerful way to analyze, visualize, and explore spatial data. A Geographic Information System (GIS) is a mapping technology that allows users to analyze spatial data and produce cartographic visualizations. This workshop will teach you the foundational concepts of GIS that are applicable across platforms."
  - date: 2027-01-27
    time: 11:00 
-   title: "Mapping Fundamentals: Introduction to QGIS"
+   title: "Introduction to QGIS"
    workshop: mapping-fundamentals
-   description: "QGIS is an open-source GIS platform that allows users to analyze spatial data and produce cartographic visualizations. This workshop will teach you the foundational concepts of QGIS that are applicable across platforms."
+   description: "QGIS is an open-source GIS platform that allows users to analyze spatial data and produce cartographic visualizations. This workshop will teach you the foundational concepts of QGIS and work through practical exercises to expand your skills and familiarity with the software."
  - date: 2027-01-27
    time: 12:30
    title: "Wrap-Up"
